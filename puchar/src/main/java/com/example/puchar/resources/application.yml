@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/puchar_db
+    username: appuser
+    password: 123
+  jpa:
+    hibernate:
+      ddl-auto: update   # do developmentu; w produkcji użyj migracji (Flyway)
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+server:
+  port: 8080
